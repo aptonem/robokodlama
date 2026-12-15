@@ -1,0 +1,52 @@
+/* baloo-2-latin-500-normal */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/fonts/baloo-2-latin-500-normal.woff2) format('woff2');
+}
+/* baloo-2-latin-ext-500-normal */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/fonts/baloo-2-latin-ext-500-normal.woff2) format('woff2');
+}
+/* baloo-2-latin-700-normal */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/fonts/baloo-2-latin-700-normal.woff2) format('woff2');
+}
+/* baloo-2-latin-ext-700-normal */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/fonts/baloo-2-latin-ext-700-normal.woff2) format('woff2');
+}
+/* baloo-2-latin-800-normal */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url(/fonts/baloo-2-latin-800-normal.woff2) format('woff2');
+}
+/* baloo-2-latin-ext-800-normal */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url(/fonts/baloo-2-latin-ext-800-normal.woff2) format('woff2');
+}
+/* Temel Yazı: dik temel harf yazı tipi (tasarım: HBY Tasarım) */
+@font-face{font-family:"TemelYazi";font-style:normal;font-display:swap;font-weight:100 350;src:url(/fonts/temelyazi-300.woff2) format('woff2')}
+@font-face{font-family:"TemelYazi";font-style:normal;font-display:swap;font-weight:351 599;src:url(/fonts/temelyazi-400.woff2) format('woff2')}
+@font-face{font-family:"TemelYazi";font-style:normal;font-display:swap;font-weight:600 900;src:url(/fonts/temelyazi-700.woff2) format('woff2')}

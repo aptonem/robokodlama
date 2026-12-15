@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Öğretmenler için ders planları | Robo Kodlama</title>
+<meta name="description" content="Robo Eve Dönüyor oyunuyla sınıfta kodlama: sıralama, döngüler ve hata ayıklama için üç hazır ders planı ve bilgisayarsız etkinlikler.">
+<link rel="canonical" href="https://robokodlama.me/ogretmenler.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Öğretmenler için ders planları | Robo Kodlama">
+<meta property="og:description" content="Robo Eve Dönüyor oyunuyla sınıfta kodlama: sıralama, döngüler ve hata ayıklama için üç hazır ders planı ve bilgisayarsız etkinlikler.">
+<meta property="og:image" content="https://robokodlama.me/og.png">
+<meta property="og:locale" content="tr_TR">
+<link rel="stylesheet" href="/fonts/baloo.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffd84d,#1f1b3d);--ink:light-dark(#2b2340,#f7f2ff);--panel:light-dark(#fffaf0,#2d2958);--soft:light-dark(#fff1c2,#3a356e);--line:light-dark(#2b2340,#0e0c22);--acc:#ff5a5f;--ok:#2ec46b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:700 20px/1.6 "TemelYazi","Baloo 2",system-ui,sans-serif;-webkit-text-stroke:.012em currentColor}
+h1,h2,h3,.home,.play{-webkit-text-stroke:.035em currentColor}
+.top{max-width:860px;margin:0 auto;padding:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.top a.home{display:flex;gap:10px;align-items:center;color:inherit;text-decoration:none;font-weight:800;font-size:22px;flex:1}
+.top svg{width:40px;height:40px}
+.play{background:var(--ok);color:#fff;text-decoration:none;font-weight:800;padding:8px 20px;border:4px solid var(--line);border-radius:16px;box-shadow:0 4px 0 var(--line);min-height:48px;display:inline-flex;align-items:center}
+main{max-width:860px;margin:8px auto 28px;padding:28px 24px;background:var(--panel);border:4px solid var(--line);border-radius:22px;box-shadow:0 6px 0 var(--line)}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.05;margin:0 0 10px}
+h2{font-size:27px;margin:30px 0 6px;line-height:1.2}
+h3{font-size:22px;margin:18px 0 4px}
+p,li{max-width:70ch}
+a{color:inherit;font-weight:800}
+.lead{font-size:22px}
+.box{background:var(--soft);border:3px solid var(--line);border-radius:16px;padding:12px 18px;margin:16px 0}
+.box p{margin:6px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{text-align:left;padding:8px 10px;border-bottom:2px solid color-mix(in srgb,var(--ink) 15%,transparent);vertical-align:top}
+footer{max-width:860px;margin:0 auto;padding:0 16px 40px;display:flex;gap:6px 20px;flex-wrap:wrap;align-items:center;font-weight:800;font-size:22px;-webkit-text-stroke:.035em currentColor}
+footer a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:600px){main{padding:20px 16px}table{font-size:15px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Robo Eve Dönüyor ile sınıfta kodlama: 3 ders planı","url":"https://robokodlama.me/ogretmenler.html","inLanguage":"tr","learningResourceType":"Ders planı","educationalLevel":"Okul öncesi ve ilkokul","typicalAgeRange":"5-9","teaches":["Sıralama","Döngüler","Hata ayıklama"],"isAccessibleForFree":true,"audience":{"@type":"EducationalAudience","educationalRole":"teacher"}}</script>
+</head>
+<body>
+<header class="top"><a class="home" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><line x1="50" y1="6" x2="50" y2="20" stroke="#2b2340" stroke-width="4"/><circle cx="50" cy="7" r="6" fill="#ff5a5f" stroke="#2b2340" stroke-width="3"/><rect x="18" y="18" width="64" height="44" rx="16" fill="#ff8a3d" stroke="#2b2340" stroke-width="4"/><rect x="26" y="26" width="48" height="28" rx="10" fill="#2b2340"/><circle cx="40" cy="40" r="7" fill="#7ff0ff"/><circle cx="60" cy="40" r="7" fill="#7ff0ff"/><rect x="28" y="62" width="44" height="22" rx="8" fill="#3a86ff" stroke="#2b2340" stroke-width="4"/><circle cx="32" cy="88" r="9" fill="#2b2340"/><circle cx="68" cy="88" r="9" fill="#2b2340"/></svg>Robo Kodlama</a><a class="play" href="/">Oyunu oyna</a></header>
+<main>
+
+<h1>Öğretmenler için ders planları</h1>
+<p class="lead">Robo Eve Dönüyor, okul öncesi ve ilkokul sınıflarında akıllı tahta ya da tabletlerle kullanılabilir. Aşağıdaki üç ders, her biri yaklaşık 40 dakikalık, birbirinin devamı olan planlardır.</p>
+<div class="box"><p><b>Hazırlık:</b> Oyunu akıllı tahtada açın. Sesli yönergeleri açık bırakabilirsiniz. Oyun kurulum ya da üyelik istemez; ilerleme yalnızca o cihazda tutulur.</p><p><b>Yazı tipi:</b> Oyundaki ve bu sayfadaki yazılar, ilkokulda öğretilen dik temel harf biçimini izleyen Temel Yazı yazı tipiyle gösterilir. Öğrenciler tahtada, defterlerinde gördükleri harflerin aynısını görür.</p></div>
+
+<h2>Ders 1: Adım adım düşünmek (sıralama)</h2>
+<table>
+<tr><th>Kazanım</th><td>Bir hedefe ulaşmak için adımları doğru sırayla planlar.</td></tr>
+<tr><th>Bölümler</th><td>1-6</td></tr>
+<tr><th>Malzeme</th><td>Akıllı tahta, yere yapıştırmak için bant ya da tebeşir, ok çizilmiş kartlar</td></tr>
+</table>
+<h3>Isınma: Sınıf robotu (10 dk, bilgisayarsız)</h3>
+<p>Yere bantla 4×4 bir ızgara yapın. Bir öğrenci robot olur, bir köşede durur. Sınıf, ok kartlarını tahtaya sırayla dizerek robotu karşı köşedeki "eve" götürecek programı yazar. Robot yalnızca kartlarda yazanı yapar: kartta ne varsa o, fazlası değil.</p>
+<h3>Oyun (20 dk)</h3>
+<p>1-3. bölümleri birlikte oynayın. Bu bölümlerde beyaz noktalar doğru yolu, turuncu çizgi ise yazılan programın Robo'yu nereye götüreceğini gösterir. Öğrencilerden sırayla bir kart söylemelerini isteyin. 4-6. bölümlerde yardım yoktur; önce yolu parmakla takip edip sonra kartları koymalarını hatırlatın.</p>
+<h3>Kapanış (10 dk)</h3>
+<ul><li>Kartların sırası değişirse ne olur?</li><li>Robo neden bazen kayaya çarptı?</li><li>Sabah okula gelirken yaptığın adımları sırayla söyleyebilir misin?</li></ul>
+
+<h2>Ders 2: Tekrarı kısaltmak (döngüler)</h2>
+<table>
+<tr><th>Kazanım</th><td>Tekrar eden adımları fark eder ve bunları tek bir "tekrarla" komutuyla ifade eder.</td></tr>
+<tr><th>Bölümler</th><td>7-12, ileri gruplar için 13-22</td></tr>
+<tr><th>Malzeme</th><td>Akıllı tahta, "Tekrarla" yazılı büyük bir kart</td></tr>
+</table>
+<h3>Isınma: Dans programı (10 dk)</h3>
+<p>Sınıfa basit bir dans öğretin: "el çırp, el çırp, el çırp, el çırp, zıpla". Sonra aynı dansı "4 kere el çırp, zıpla" diye yazın. Hangisi daha kısa? Programcılar da uzun tekrarları böyle kısaltır.</p>
+<h3>Oyun (20 dk)</h3>
+<p>7. bölümde Tekrarla kartı tanıtılır: Robo'nun 7 adım sağa gitmesi gerekir. Önce 7 ayrı ok kartıyla, sonra Tekrarla ile çözün ve kart sayılarını karşılaştırın. 8. bölümdeki merdiven, iki kartlı bir desenin tekrarıdır; desenin ne olduğunu öğrencilere buldurun.</p>
+<h3>Kapanış (10 dk)</h3>
+<ul><li>Hangi çözüm daha çok yıldız kazandırdı, neden?</li><li>Günlük hayatta neleri "tekrarla"yoruz? (diş fırçalama, merdiven çıkma, şarkının nakaratı)</li></ul>
+
+<h2>Ders 3: Hatayı bulmak (hata ayıklama)</h2>
+<table>
+<tr><th>Kazanım</th><td>Beklenen ve gerçekleşen sonucu karşılaştırarak bir programdaki hatayı bulur ve düzeltir.</td></tr>
+<tr><th>Bölümler</th><td>3, 6, 9, 12 (tamir görevleri); ileri gruplar için 27, 32, 37</td></tr>
+<tr><th>Malzeme</th><td>Akıllı tahta</td></tr>
+</table>
+<h3>Isınma: Bozuk tarif (10 dk)</h3>
+<p>Tahtaya bir sandviç tarifi yazın ama bir adımı yanlış sıraya koyun ("ekmeği ye" adımı "peyniri koy"dan önce gelsin). Öğrenciler hatayı bulsun. Hata bulmak ayıp değil, programcıların her gün yaptığı iştir.</p>
+<h3>Oyun (20 dk)</h3>
+<p>Turuncu bölümler tamir görevidir: program hazır gelir ama bozuktur. Önce Başlat'a basıp Robo'nun nerede şaştığını izleyin. "Robo nereye gitmeliydi, nereye gitti?" sorusunu sorun. Yanlış karta dokunup Sil'e basmak ya da karta dokunup yeni bir oka basmak hatayı düzeltir.</p>
+<h3>Kapanış (10 dk)</h3>
+<ul><li>Hatayı nasıl buldun? İzleyerek mi, kartları tek tek okuyarak mı?</li><li>Bir hatayı düzeltince başka bir hata çıktı mı?</li></ul>
+
+<h2>Değerlendirme için ipuçları</h2>
+<ul>
+<li>Yıldızlar, çözümün kaç kartla yapıldığını gösterir. 3 yıldız, en kısa programdır; 1 yıldız da başarıdır.</li>
+<li>Öğrencinin çözümü sesli anlatması ("önce iki sağa, sonra aşağı") kartları koymaktan daha değerli bir göstergedir.</li>
+<li>Usta dünyasında (41-65) kart sayısı sınırlıdır; bu bölümler Tekrarla kavramının gerçekten anlaşılıp anlaşılmadığını gösterir.</li>
+</ul>
+
+</main>
+<footer><span>© 2026 robokodlama.me. Tüm hakları saklıdır.</span><a href="/">Oyun</a><a href="/ogretmenler.html">Öğretmenler için</a><a href="/kodlama-nedir.html">Kodlama nedir?</a><a href="/hakkimizda.html">Hakkımızda</a><a href="/iletisim.html">İletişim</a><a href="/gizlilik.html">Gizlilik</a></footer>
+</body>
+</html>

@@ -1,0 +1,2 @@
+Seslendirme dosyalari buraya gelecek: 01.mp3 ... 92.mp3
+Sira icin kaynak/seslendirme-listesi.md dosyasina bak.
